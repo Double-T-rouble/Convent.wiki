@@ -2,4 +2,4 @@
 
 Над проектом работали: 
 - Айдин С., ПИ-20а
-- Синяев А., ПИ-20а
+- Синяев А., ПИ-20а ([Роли и цели](https://github.com/Double-T-rouble/Convent.wiki.git), [Юзкейсы](https://github.com/Double-T-rouble/Convent.wiki.git))
